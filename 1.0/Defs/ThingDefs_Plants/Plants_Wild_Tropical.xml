@@ -2,8 +2,8 @@
 <Defs>
   <ThingDef ParentName="TreeBase">
     <defName>PlantTieshu</defName>
-    <label>铁树</label>
-    <description>一种质地坚硬的树木，堪比钢铁（其实就是钢铁）。</description>
+    <label>Steel Tree</label>
+    <description>A hard wood tree; comparable to steel (as in iron and steel).</description>
     <graphicData>
       <texPath>Things/Plant/TreeTieshu</texPath>
       <graphicClass>Graphic_Random</graphicClass>
@@ -42,8 +42,8 @@
   </ThingDef>
   <ThingDef ParentName="TreeBase">
     <defName>PlantYinshu</defName>
-    <label>银树</label>
-    <description>这就是钱！</description>
+    <label>Silver Tree</label>
+    <description>Here's the money!</description>
     <graphicData>
       <texPath>Things/Plant/TreeYinshu</texPath>
       <graphicClass>Graphic_Random</graphicClass>
@@ -81,8 +81,8 @@
   </ThingDef>
   <ThingDef ParentName="TreeBase">
     <defName>PlantJinshu</defName>
-    <label>金树</label>
-    <description>贵重物品，不能流通！</description>
+    <label>Gold Tree</label>
+    <description>Valuables can not be circulated!</description>
     <graphicData>
       <texPath>Things/Plant/TreeJinshu</texPath>
       <graphicClass>Graphic_Random</graphicClass>
@@ -120,8 +120,8 @@
   </ThingDef>
   <ThingDef ParentName="TreeBase">
     <defName>PlantBoligangshu</defName>
-    <label>玻璃钢树</label>
-    <description>丰富的树脂可以用来合成玻璃钢。</description>
+    <label>Plasteel Tree</label>
+    <description>A rich resin can be used to make fiberglass.</description>
     <graphicData>
       <texPath>Things/Plant/TreeBoligangshu</texPath>
       <graphicClass>Graphic_Random</graphicClass>
@@ -162,8 +162,8 @@
   </ThingDef>
   <ThingDef ParentName="TreeBase">
     <defName>PlantJixieshu</defName>
-    <label>机械树</label>
-    <description>长满齿轮与螺丝的树？！</description>
+    <label>Component Tree</label>
+    <description>A tree full of gears and screws?!</description>
     <graphicData>
       <texPath>Things/Plant/TreeJixieshu</texPath>
       <graphicClass>Graphic_Random</graphicClass>
@@ -200,8 +200,8 @@
   </ThingDef>
   <ThingDef ParentName="TreeBase">
     <defName>PlantYoushu</defName>
-    <label>铀树</label>
-    <description>充满放射性元素？的树。</description>
+    <label>Uranium Tree</label>
+    <description>Full of radioactive elements? Tree.</description>
     <graphicData>
       <texPath>Things/Plant/TreeYoushu</texPath>
       <graphicClass>Graphic_Random</graphicClass>
@@ -238,8 +238,8 @@
   </ThingDef>
   <ThingDef ParentName="TreeBase">
     <defName>PlantSushengyang</defName>
-    <label>速生杨</label>
-    <description>速生杨，生长速度快，但木质较软。</description>
+    <label>Fast-growing poplar</label>
+    <description>Fast-growing poplars grow quickly but have relatively soft wood.</description>
     <graphicData>
       <texPath>Things/Plant/TreeShushengyang</texPath>
       <graphicClass>Graphic_Random</graphicClass>

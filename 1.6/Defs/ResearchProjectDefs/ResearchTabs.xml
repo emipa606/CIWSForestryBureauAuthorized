@@ -3,6 +3,6 @@
   <!-- To add a research tab, make a new ResearchTabDef here and then set the <tab> field of your research project to match it -->
   <ResearchTabDef>
     <defName>LinYeJu</defName>
-    <label>林业局授权</label>
+    <label>Authorized by the Forestry Bureau</label>
   </ResearchTabDef>
 </Defs>

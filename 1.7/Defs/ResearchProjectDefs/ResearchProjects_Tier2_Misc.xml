@@ -3,8 +3,8 @@
   <!--================================ Tier 2: Non-electric ====================================-->
   <ResearchProjectDef>
     <defName>LinYeJuShouQuanA</defName>
-    <label>林业局授权A</label>
-    <description>获得林业局A级授权，解锁种植实验中的资源植物。</description>
+    <label>Forestry empowerment A</label>
+    <description>Obtain forestry authority level A license to unlock resource plants in planting experiments.</description>
     <baseCost>1500</baseCost>
     <techLevel>Industrial</techLevel>
     <prerequisites>
@@ -16,8 +16,8 @@
   </ResearchProjectDef>
   <ResearchProjectDef>
     <defName>LinYeJuShouQuanB</defName>
-    <label>林业局授权B</label>
-    <description>获得林业局B级授权，解锁种植实验中的资源植物。</description>
+    <label>Forestry empowerment B</label>
+    <description>Obtain forestry authority level B license to unlock resource plants in planting experiments.</description>
     <baseCost>3000</baseCost>
     <techLevel>Industrial</techLevel>
     <prerequisites>

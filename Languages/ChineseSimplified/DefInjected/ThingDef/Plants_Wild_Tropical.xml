@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <PlantTieshu.label>铁树</PlantTieshu.label>
   <PlantTieshu.description>一种质地坚硬的树木，堪比钢铁（其实就是钢铁）。</PlantTieshu.description>
@@ -29,4 +29,18 @@
   <!-- EN: 这就是钱！ -->
   <!-- EN: 铀树 -->
   <!-- EN: 充满放射性元素？的树。 -->
+  <!-- EN: Plasteel Tree -->
+  <!-- EN: A rich resin can be used to make fiberglass. -->
+  <!-- EN: Gold Tree -->
+  <!-- EN: Valuables can not be circulated! -->
+  <!-- EN: Component Tree -->
+  <!-- EN: A tree full of gears and screws?! -->
+  <!-- EN: Fast-growing poplar -->
+  <!-- EN: Fast-growing poplars grow quickly but have relatively soft wood. -->
+  <!-- EN: Steel Tree -->
+  <!-- EN: A hard wood tree; comparable to steel (as in iron and steel). -->
+  <!-- EN: Silver Tree -->
+  <!-- EN: Here's the money! -->
+  <!-- EN: Uranium Tree -->
+  <!-- EN: Full of radioactive elements? Tree. -->
 </LanguageData>

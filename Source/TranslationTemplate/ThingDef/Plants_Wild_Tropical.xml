@@ -1,31 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
-  <!-- EN: 玻璃钢树 -->
-  <PlantBoligangshu.label>玻璃钢树</PlantBoligangshu.label>
-  <!-- EN: 丰富的树脂可以用来合成玻璃钢。 -->
-  <PlantBoligangshu.description>丰富的树脂可以用来合成玻璃钢。</PlantBoligangshu.description>
-  <!-- EN: 金树 -->
-  <PlantJinshu.label>金树</PlantJinshu.label>
-  <!-- EN: 贵重物品，不能流通！ -->
-  <PlantJinshu.description>贵重物品，不能流通！</PlantJinshu.description>
-  <!-- EN: 机械树 -->
-  <PlantJixieshu.label>机械树</PlantJixieshu.label>
-  <!-- EN: 长满齿轮与螺丝的树？！ -->
-  <PlantJixieshu.description>长满齿轮与螺丝的树？！</PlantJixieshu.description>
-  <!-- EN: 速生杨 -->
-  <PlantSushengyang.label>速生杨</PlantSushengyang.label>
-  <!-- EN: 速生杨，生长速度快，但木质较软。 -->
-  <PlantSushengyang.description>速生杨，生长速度快，但木质较软。</PlantSushengyang.description>
-  <!-- EN: 铁树 -->
-  <PlantTieshu.label>铁树</PlantTieshu.label>
-  <!-- EN: 一种质地坚硬的树木，堪比钢铁（其实就是钢铁）。 -->
-  <PlantTieshu.description>一种质地坚硬的树木，堪比钢铁（其实就是钢铁）。</PlantTieshu.description>
-  <!-- EN: 银树 -->
-  <PlantYinshu.label>银树</PlantYinshu.label>
-  <!-- EN: 这就是钱！ -->
-  <PlantYinshu.description>这就是钱！</PlantYinshu.description>
-  <!-- EN: 铀树 -->
-  <PlantYoushu.label>铀树</PlantYoushu.label>
-  <!-- EN: 充满放射性元素？的树。 -->
-  <PlantYoushu.description>充满放射性元素？的树。</PlantYoushu.description>
+  <!-- EN: Plasteel Tree -->
+  <PlantBoligangshu.label>Plasteel Tree</PlantBoligangshu.label>
+  <!-- EN: A rich resin can be used to make fiberglass. -->
+  <PlantBoligangshu.description>A rich resin can be used to make fiberglass.</PlantBoligangshu.description>
+  <!-- EN: Gold Tree -->
+  <PlantJinshu.label>Gold Tree</PlantJinshu.label>
+  <!-- EN: Valuables can not be circulated! -->
+  <PlantJinshu.description>Valuables can not be circulated!</PlantJinshu.description>
+  <!-- EN: Component Tree -->
+  <PlantJixieshu.label>Component Tree</PlantJixieshu.label>
+  <!-- EN: A tree full of gears and screws?! -->
+  <PlantJixieshu.description>A tree full of gears and screws?!</PlantJixieshu.description>
+  <!-- EN: Fast-growing poplar -->
+  <PlantSushengyang.label>Fast-growing poplar</PlantSushengyang.label>
+  <!-- EN: Fast-growing poplars grow quickly but have relatively soft wood. -->
+  <PlantSushengyang.description>Fast-growing poplars grow quickly but have relatively soft wood.</PlantSushengyang.description>
+  <!-- EN: Steel Tree -->
+  <PlantTieshu.label>Steel Tree</PlantTieshu.label>
+  <!-- EN: A hard wood tree; comparable to steel (as in iron and steel). -->
+  <PlantTieshu.description>A hard wood tree; comparable to steel (as in iron and steel).</PlantTieshu.description>
+  <!-- EN: Silver Tree -->
+  <PlantYinshu.label>Silver Tree</PlantYinshu.label>
+  <!-- EN: Here's the money! -->
+  <PlantYinshu.description>Here's the money!</PlantYinshu.description>
+  <!-- EN: Uranium Tree -->
+  <PlantYoushu.label>Uranium Tree</PlantYoushu.label>
+  <!-- EN: Full of radioactive elements? Tree. -->
+  <PlantYoushu.description>Full of radioactive elements? Tree.</PlantYoushu.description>
 </LanguageData>
